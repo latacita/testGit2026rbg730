@@ -27,4 +27,14 @@
 18	merge Herramientas		sale conflicto en el archivo bitácora
 					edito bitácora y lo dejo como debería estar
 					hago add y commit del paso 18
+19	git checkout master
+	merge DatosPersonales		salto un conflicto con bitácora
+					modifique los datos a correcto, hice add y un commit
+20	edito la bitácora
+21	git tag FusionTerminada
+22	hago origin push de merge
+	y de la etiqueta		sale conflicto por q el bot me genero un archivo nuevo
+					lo traigo con pull resuelvo el problema add + commit de paso 22
+					push de master
+23 	edito y hago commit y push final
 
