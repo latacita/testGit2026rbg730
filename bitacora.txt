@@ -6,3 +6,13 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+13					se podrían hacer por fast forward debido a que la rama
+					master no tiene commits y solo hay un commit en la rama DatosPersonales
+10	editar herramientas.txt
+11	git stash			guardo los avances
+	stash list 			para comprobar
+	checkout master			vuelvo a mmaster
+
+12	push -u origin DatosPersonales	subo al repositorio la rama DatosPersonales
+13	sale arriba
+14	edito bitácora y guardo
