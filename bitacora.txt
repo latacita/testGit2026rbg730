@@ -1,8 +1,12 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Belmonte García, Ramón                                     %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1	clonar repo
+2	Branch DatosPersonales
+3	editar fichero DatosPrueba
+4	editar bitacora
