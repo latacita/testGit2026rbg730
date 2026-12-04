@@ -1,11 +1,16 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre): Belmonte García, Ramón                                     %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1	clonar repo
+2	Branch DatosPersonales
+3	editar fichero DatosPrueba
+4	editar bitácora
+
 13					se podrían hacer por fast forward debido a que la rama
 					master no tiene commits y solo hay un commit en la rama DatosPersonales
 10	editar herramientas.txt
