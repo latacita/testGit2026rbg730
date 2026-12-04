@@ -15,4 +15,11 @@
 
 12	push -u origin DatosPersonales	subo al repositorio la rama DatosPersonales
 13	sale arriba
-14	edito bitácora y guardo
+14	edito bitácora hago commit 
+15 	git checkout Herramientas
+16	git stash pop, add y commit
+17	checkout master
+18	merge Herramientas		sale conflicto en el archivo bitácora
+					edito bitácora y lo dejo como debería estar
+					hago add y commit del paso 18
+
